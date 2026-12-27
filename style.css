@@ -1,0 +1,125 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+nav{
+    background-color: #0f172a;
+    padding: 15px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.Sections{
+    color: white;
+}
+
+#Logo{
+    color: white;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    font-size: 25px;
+    color: lightblue;
+}
+
+.Home-Section{
+    text-align: center;
+    background-color: rgb(12, 12, 57);
+    padding: 20px;
+    color: white;
+}
+
+button{
+    border: none;
+    border-radius: 15px;
+    background-color:rgb(47, 7, 111);
+    color: white;
+    padding: 5px 5px;
+    font-weight: bold
+}
+
+button:hover{
+    cursor:pointer;
+}
+
+.Articles{
+    padding: 20px;
+}
+
+.Articles-Card{
+    padding: 15px;
+    width: 250px;
+    background-color: white;
+    border: 4px solid black;
+    border-radius: 12px;
+    transition: transform 0.3s;
+    text-align: center;
+}
+
+.flex{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+
+table{
+    border: 7px black;
+}
+
+th, td{
+    border: 1px solid black;
+    padding: 5px;
+    text-align: center;
+}
+
+th{
+    background-color: black;
+    color: white;
+    position: sticky;
+    top: 0;
+}
+
+table{
+    width: 70%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    box-shadow: 10px 10px 15px rgba(0,0,0,0.2);
+}
+
+h2{
+    text-align: center;
+}
+
+.Subscribe-Section{
+    text-align: center;
+    background-color: rgb(12, 12, 57);
+    padding: 20px;
+    color: white;
+}
+
+input{
+    background-color: white;
+    border: none;
+    border-radius: 20px;
+    text-align: center;
+    padding: 5px;
+}
+
+.Contact{
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.Contacts{
+    color: aliceblue;
+}
+
+.Comparison-Section{
+    background-color: white;
+    padding: 20px;
+}
